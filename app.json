@@ -1,0 +1,9 @@
+{
+  "name": "Tide Post",
+  "slug": "tide-post",
+  "version": "1.0.0",
+  "tagline": "Carry lantern signals across five fogbound harbors.",
+  "description": "A quiet, tactile puzzle about routing color-coded lantern signals from the signal station to waiting boats. Five handmade harbors introduce bends, crossing signals and synchronizing two routes. Works with touch or keyboard and runs entirely within the app.",
+  "category": "entertainment",
+  "bundle_dir": "bundle"
+}

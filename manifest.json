@@ -1,0 +1,18 @@
+{
+  "schema": 4,
+  "required_executas": [],
+  "ui": {
+    "bundle": { "format": "static-spa", "entry": "index.html" },
+    "views": [
+      {
+        "name": "main",
+        "title": "Tide Post",
+        "default": true,
+        "min_size": { "w": 320, "h": 460 },
+        "default_size": { "w": 960, "h": 760 },
+        "single_instance": true
+      }
+    ],
+    "form_factors": ["desktop", "mobile"]
+  }
+}
