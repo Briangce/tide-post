@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#081820">
+  <title>Tide Post</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="harbors.js" defer></script>
+  <script src="game.js" defer></script>
+</head>
+<body>
+  <main>
+    <header class="masthead">
+      <div>
+        <div class="eyebrow">Lantern dispatch</div>
+        <h1>Tide Post</h1>
+      </div>
+      <ol class="voyage" aria-label="Harbor progress"></ol>
+    </header>
+    <section class="deck" aria-labelledby="harbor-name">
+      <div class="log">
+        <div class="eyebrow" id="harbor-stage"></div>
+        <h2 id="harbor-name"></h2>
+        <p id="harbor-note"></p>
+        <p class="instructions">Turn the mirrors to steer each signal from its lantern to the matching boat.</p>
+        <div class="signals" id="signals"></div>
+      </div>
+      <div class="play">
+        <div class="board-frame">
+          <div class="board" aria-label="Harbor map"></div>
+          <canvas aria-hidden="true"></canvas>
+        </div>
+        <div class="controls">
+          <button id="reset" type="button">Reset</button>
+          <p id="result" role="status"></p>
+          <button id="next" type="button" hidden>Next harbor</button>
+        </div>
+      </div>
+    </section>
+    <footer>
+      <span>Night service · signal routing</span>
+      <button id="sound" type="button" aria-pressed="false">Sound off</button>
+    </footer>
+  </main>
+</body>
+</html>
